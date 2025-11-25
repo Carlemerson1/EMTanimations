@@ -1,0 +1,13 @@
+# This file is used internally by FFMPEG.
+file 'file:/Users/carlemerson1/Projects/EMT Media/Vids/Manim/media/videos/sindemo/2160p60/partial_movie_files/SinDemo/1457378895_1656985556_223132457.mp4'
+file 'file:/Users/carlemerson1/Projects/EMT Media/Vids/Manim/media/videos/sindemo/2160p60/partial_movie_files/SinDemo/1993220219_643979875_3501557176.mp4'
+file 'file:/Users/carlemerson1/Projects/EMT Media/Vids/Manim/media/videos/sindemo/2160p60/partial_movie_files/SinDemo/1993220219_2180270126_4068703012.mp4'
+file 'file:/Users/carlemerson1/Projects/EMT Media/Vids/Manim/media/videos/sindemo/2160p60/partial_movie_files/SinDemo/1993220219_123751031_3885526567.mp4'
+file 'file:/Users/carlemerson1/Projects/EMT Media/Vids/Manim/media/videos/sindemo/2160p60/partial_movie_files/SinDemo/1993220219_3598435495_1558864385.mp4'
+file 'file:/Users/carlemerson1/Projects/EMT Media/Vids/Manim/media/videos/sindemo/2160p60/partial_movie_files/SinDemo/1993220219_719288936_2596865512.mp4'
+file 'file:/Users/carlemerson1/Projects/EMT Media/Vids/Manim/media/videos/sindemo/2160p60/partial_movie_files/SinDemo/1993220219_2318836581_2213097003.mp4'
+file 'file:/Users/carlemerson1/Projects/EMT Media/Vids/Manim/media/videos/sindemo/2160p60/partial_movie_files/SinDemo/1993220219_1123866326_395301940.mp4'
+file 'file:/Users/carlemerson1/Projects/EMT Media/Vids/Manim/media/videos/sindemo/2160p60/partial_movie_files/SinDemo/1993220219_3458551614_2140743735.mp4'
+file 'file:/Users/carlemerson1/Projects/EMT Media/Vids/Manim/media/videos/sindemo/2160p60/partial_movie_files/SinDemo/1993220219_1761112952_3058203401.mp4'
+file 'file:/Users/carlemerson1/Projects/EMT Media/Vids/Manim/media/videos/sindemo/2160p60/partial_movie_files/SinDemo/1993220219_2410258537_3919894162.mp4'
+file 'file:/Users/carlemerson1/Projects/EMT Media/Vids/Manim/media/videos/sindemo/2160p60/partial_movie_files/SinDemo/1993220219_2433369006_2725259039.mp4'
